@@ -2,6 +2,8 @@
 
 Firescope 1.0.3's own Bullet R1 driver does not work with firmware 668: the USB endpoint and data layout changed, and Windows shows the roaster as a COM port. This replaces that driver with one that uses the COM port.
 
+**Other models:** it should also work with the Aillio R2 and R2 Pro, since they use the same protocol as the Bullet R1 v2 on firmware 668. **This is untested.** Only the Bullet R1 v2 has been checked. On an R2 or R2 Pro, select the Bullet R1 machine in Firescope. The USB product ID may differ, so set `FIRESCOPE_R1_PORT` to the COM port or device path if it is not found.
+
 Files (keep them in one folder):
 
 - `README.md`
